@@ -1,0 +1,35 @@
+{
+  "name": "claude-code-cn-doctor",
+  "version": "1.0.0",
+  "description": "One-command China direct-connect diagnostics & config helper for Claude Code, Codex CLI, and Gemini CLI via VAND AI gateway.",
+  "type": "module",
+  "bin": {
+    "claude-code-cn-doctor": "./bin/doctor.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node bin/doctor.js --json"
+  },
+  "keywords": [
+    "claude-code",
+    "codex-cli",
+    "gemini-cli",
+    "china",
+    "api-gateway",
+    "vand-ai",
+    "doctor"
+  ],
+  "homepage": "https://vand.app/guides/claude-code",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koso-cc/claude-code-cn-doctor.git"
+  },
+  "license": "MIT"
+}
